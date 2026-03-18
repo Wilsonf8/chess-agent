@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# Debug artifacts
+debug/
